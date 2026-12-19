@@ -36,6 +36,3 @@ O banco possui um healthcheck; o Node só inicia após o banco estar saudável. 
 
 Use `Ctrl+C` ou, em outro terminal, `docker compose down`. Para remover também os dados, use `docker compose down -v` (apaga o banco).
 
-## Publicar
-
-Crie um repositório público e envie estes arquivos para a branch `main`. O link do repositório deve ser fornecido ao avaliador. As senhas no Compose são **apenas para desenvolvimento local** e não devem ser usadas em produção.
